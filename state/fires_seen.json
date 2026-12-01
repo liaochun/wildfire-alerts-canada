@@ -81,7 +81,7 @@
       "agency": "BC",
       "lat": 57.88342,
       "lon": -123.64605,
-      "size": 42,
+      "size": 41.6,
       "stage": "UC"
     },
     "2026_BC_2026-G92324": {
@@ -146,76 +146,6 @@
       "lon": -123.77122,
       "size": 337.23,
       "stage": "UC"
-    },
-    "2026_NB_2026397": {
-      "agency": "NB",
-      "lat": 47.62468,
-      "lon": -64.96726,
-      "size": 0.1,
-      "stage": "UC"
-    },
-    "2026_NT_FS011-26": {
-      "agency": "NT",
-      "lat": 61.39383,
-      "lon": -121.69933,
-      "size": 772,
-      "stage": "OC"
-    },
-    "2026_NT_FS012-26": {
-      "agency": "NT",
-      "lat": 61.41647,
-      "lon": -121.69663,
-      "size": 0.1,
-      "stage": "OC"
-    },
-    "2026_NT_FS014-26": {
-      "agency": "NT",
-      "lat": 61.50545,
-      "lon": -121.39813,
-      "size": 4671,
-      "stage": "OC"
-    },
-    "2026_NT_FS016-26": {
-      "agency": "NT",
-      "lat": 61.77583,
-      "lon": -121.4275,
-      "size": 66708,
-      "stage": "OC"
-    },
-    "2026_ON_DRY_FIRE_034": {
-      "agency": "ON",
-      "lat": 49.9828,
-      "lon": -90.1717,
-      "size": 45800,
-      "stage": "UC"
-    },
-    "2026_ON_DRY_FIRE_035": {
-      "agency": "ON",
-      "lat": 49.6301,
-      "lon": -90.098,
-      "size": 30158.6,
-      "stage": "UC"
-    },
-    "2026_ON_FOR_FIRE_013": {
-      "agency": "ON",
-      "lat": 48.2768,
-      "lon": -91.3078,
-      "size": 25476,
-      "stage": "OC"
-    },
-    "2026_ON_FOR_FIRE_014": {
-      "agency": "ON",
-      "lat": 48.8934,
-      "lon": -90.9869,
-      "size": 51928.3,
-      "stage": "UC"
-    },
-    "2026_ON_FOR_FIRE_015": {
-      "agency": "ON",
-      "lat": 48.5429,
-      "lon": -91.4154,
-      "size": 42273,
-      "stage": "OC"
     },
     "2026_ON_NIP_FIRE_025": {
       "agency": "ON",
@@ -514,7 +444,7 @@
   },
   "firms_last_watermark": "2026-11-02 904",
   "last_alert_slot": [
-    "2026-11-29",
-    11
+    "2026-11-30",
+    12
   ]
 }
