@@ -147,34 +147,6 @@
       "size": 337.23,
       "stage": "UC"
     },
-    "2026_ON_NIP_FIRE_025": {
-      "agency": "ON",
-      "lat": 49.598,
-      "lon": -88.7516,
-      "size": 254,
-      "stage": "OC"
-    },
-    "2026_ON_THU_FIRE_036": {
-      "agency": "ON",
-      "lat": 50.6828,
-      "lon": -89.468,
-      "size": 301240,
-      "stage": "UC"
-    },
-    "2026_ON_THU_FIRE_060": {
-      "agency": "ON",
-      "lat": 49.5879,
-      "lon": -88.9017,
-      "size": 419,
-      "stage": "OC"
-    },
-    "2026_PC_2026RE2": {
-      "agency": "PC",
-      "lat": 51.1348,
-      "lon": -117.9208,
-      "size": 113.7,
-      "stage": "UC"
-    },
     "2026_PC_2026TH1": {
       "agency": "PC",
       "lat": 62.9988,
@@ -444,7 +416,7 @@
   },
   "firms_last_watermark": "2026-11-02 904",
   "last_alert_slot": [
-    "2026-12-01",
-    6
+    "2026-12-02",
+    1
   ]
 }
